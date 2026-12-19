@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v1.0.0/SetLive-v1.0.0-Portable.zip",
-  "sha256": "d1aefd7184d732c008fa60664ffbd6cb434e22ce46a8c8da27983bca29d01469",
-  "signature": "/nExrIK0eCauhLpEgIrfEyu/f0DalF+lHcJzox9khRmDv5qZoLlGQlpNHkRDmTBouuGLy292BH4EsRhVyyNlAQ==",
-  "notes": "SetLive L2/L3 Order Flow v1.0.0: Direct Universal Rithmic R|Protocol (Auto-Detect + 29 Prop Firms/Systems, zero bridge needed) & Live Connection Feedback."
+  "sha256": "0e9f26a9d93da43f0bb95cd4eeac3877f0ea5358e77687e22d79ebb615267e50",
+  "signature": "0eJykSRAId9IpRu+MelCg6J0DGk+GEsOaLGM5T4tA+djuFXztAGiBCjmElY08pwkYPAewT90S5Yc4z0eL+0vDw==",
+  "notes": "SetLive L2/L3 Order Flow v1.0.0: Bundled Rithmic protocol_buffers + SSL certificates for Direct R|Protocol connections."
 }
