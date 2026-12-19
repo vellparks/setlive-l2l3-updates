@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v1.0.0/SetLive-v1.0.0-Portable.zip",
-  "sha256": "22f94f0aadb31e7f06d2a17a9db3ad4d8abcb11c2ea94929757810f5d0c98704",
-  "signature": "zB7vTGO5JtD1StdoB7IHGU3mHc3/LWDK9hgoIqkr8n8/Z1S0meTF7oImm1TzgXZpKbSXpV71cAwigjdSU1XZAw==",
+  "sha256": "1b75b0c228e7295600a424d06e0d6099b783933f8ab177f90196c2e6453dfa21",
+  "signature": "L5vEnZxJ96NE+dl7Vqq20S7HrmyJBQGK9UBu4kiUarhRRq6S3uPVwi4kqW5UgHqrq8RTfp/ymIUEnlueyqxMAQ==",
   "notes": "SetLive L2/L3 Order Flow v1.0.0: Universal L2/L3 Connections (Rithmic, Databento, IBKR, Coinbase L3, Bybit, Binance, MT5), Big Trades, Absorption, Sweep Zones, Software Update Center & Ed25519 Licensing."
 }
