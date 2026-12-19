@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v1.0.0/SetLive-v1.0.0-Portable.zip",
-  "sha256": "98d504a190ad4f0bee191f9878b08df6595b1f136af87fdaab52efbece2f0798",
-  "signature": "1EFSm9ARmPnPxIGOEcogd39KocBuff+75dvjZcmpu7tYM+rk9A7fQTv/j24T2s6z5Cb3LHb10VlcvlCCDYcCAw==",
-  "notes": "SetLive L2/L3 Order Flow v1.0.0: Universal L2/L3 Connections (Rithmic, Databento, IBKR, Coinbase L3, Bybit, Binance, MT5) with live handshake feedback, Test Connection probe & error alerts."
+  "sha256": "d1aefd7184d732c008fa60664ffbd6cb434e22ce46a8c8da27983bca29d01469",
+  "signature": "/nExrIK0eCauhLpEgIrfEyu/f0DalF+lHcJzox9khRmDv5qZoLlGQlpNHkRDmTBouuGLy292BH4EsRhVyyNlAQ==",
+  "notes": "SetLive L2/L3 Order Flow v1.0.0: Direct Universal Rithmic R|Protocol (Auto-Detect + 29 Prop Firms/Systems, zero bridge needed) & Live Connection Feedback."
 }
