@@ -1,7 +1,7 @@
 {
   "version": "1.0.1",
   "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.1-Portable.zip",
-  "sha256": "561f01c3f710e317a09fe5baaa3d9b27b81f965917bc34ef4eb29ed20c49f41f",
-  "signature": "KQic/QOrQ3yyBoCulcOc4JzM3Ml3Dl40Z0u7RaQvd7Gj9GmFvHYNxUFrc56hO9tKs63Nc7LVo8S7rd3lo1UKCA==",
-  "notes": "SetLive v1.0.1: Active Rithmic Futures filter (no expired options), live BBO DOM updates & automatic price snap."
+  "sha256": "d1186a5953cc62b6bdf6238d929a2ea3c5e0d74aae397cefbb3a6a0d2c3c5182",
+  "signature": "R8n9NiRilv40B28WuMxpgiRqYYWd5QOrGRn3TOomly8svUfHEiK8gBdsg4YW2tm+nKt1Borm4axnE7NuHeQ4Dg==",
+  "notes": "SetLive v1.0.1: Bundled official RApiPlus.NET 13.11.0.0 bridge (SetLiveRithmicBridge.exe) with L2, L3 DBO MBO & Orangeburg Test support."
 }
