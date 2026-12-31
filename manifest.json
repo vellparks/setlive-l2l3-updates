@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.1-Portable.zip",
-  "sha256": "a9d5db23ca0537b621c67cab09da6b194e853f569c7a165a5f7351e41b178981",
-  "signature": "S/aXT8/uXnzSlPMYQIPmCh+8PSiU7J0T0ohk4MTkHFXBOO7SlNk1k08PqAMB218Oe1Tz+ZfgYjYVOXgUfqZpCA==",
-  "notes": "SetLive v1.0.1: Verified live Rithmic R|Protocol streaming (GCG7, GCJ7, ESH7, NQH7, CLG7, 6EH7) with incremental L2 DOM, BBO, LastTrade & MBO."
+  "version": "1.0.2",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.2-Patch.zip",
+  "sha256": "c78ad0f62a4d455b2d01e632630658a231fe7cfdfd7407718c83503036c96664",
+  "signature": "VpxqAed1mfO8XfDVHg3dVjl03iARIObl2CraQQOh3mAwoxsF88666c6SwguDBrztIERw1e2k9lMVCrN282fxBg==",
+  "notes": "ATAS-grade upgrade: History Plant backfill, 70% Value Area (POC/VAH/VAL), 3-row Delta/CVD/Volume strip, OHLC live legend, centered 23-row Smart DOM with depth bars & imbalance ratio, atomic MBO L2-mirror sync, and footprint rail bubbles."
 }
