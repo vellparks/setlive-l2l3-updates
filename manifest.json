@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.6-Patch.zip",
-  "sha256": "8ce56d6e5fcbc09e57f4e6d98db8d5f058682093cc56ba76f99caa913f85e1cb",
-  "signature": "+D+MzmNKOZLw8fNuOiJ2pJZtDtLKsgLaJNdp0zX0NvcgnghIqeehgRkXcVTnMLPM4vF0yQt1rjKL80/UzKS+BQ==",
-  "notes": "20 built-in Order Flow, Trend & Oscillator indicators (VWAP +/-1sd, EMA 9/21/200, SMA, Bollinger Bands, SuperTrend, Stacked Imbalances, Bar POC, RSI, MACD, CVD, ATR, Stoch) + Custom Indicator Script Studio (safe Pine-like Python DSL with 4 presets, live compile check, BUY/SELL signals & persistence)."
+  "version": "1.0.8",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.8-Patch.zip",
+  "sha256": "ddfd582d0082c42e87ab12b4a8d34f1a531588d043c03c78450a18594df5f8f2",
+  "signature": "M8OKtl5gEBbAccuwtTfZVnl7OLAlUDvtiz/Ugl0yqvLm4TvhoGF/ERCMYFsVJmneRh2ZlFeoX0S5NwdWfvT0DA==",
+  "notes": "Ultra-neat TradingView Pro bar (Order Flow & More dropdowns), 1000+ full provider bars with pagination, 26 indicators (+Ichimoku, Donchian, Pivots, ADX, OBV, CCI), Live Order Flow Metrics tab, 6 backtested Strategies with chart BUY/SELL arrows, Left 14-tool Drawing Toolbar, 8 chart styles & anchor zoom."
 }
