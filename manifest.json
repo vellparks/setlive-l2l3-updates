@@ -1,7 +1,7 @@
 {
-  "version": "3.0.1",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.0.1-Patch.zip",
-  "sha256": "c3d63d58396f977a059c771529e5c1328c61305cae18a17c347e3288bc727a56",
-  "signature": "cryy2u8k1k8kRWqrV81AUH7x20HvokPjQF89c+q3AJ9ywJcO+SKdfkLtMWoN1nx8nvePO4fHfIY4s2qtaQQJDw==",
-  "notes": "SetLive v3.0.1 Polish & Live Accuracy: TradingView hover/select-only labels (clean when unfocused!), live P&L diagonal trace line from Entry to Live/Trigger candle with dot & live unrealized P&L (+$ / R), fractional L2 wall size fix (0.42 instead of 0), accurate crypto/forex tick_value math, full Box/Shape Style Dialog (Border Color, Fill Color, Opacity %, Border Width/Style/None, Corner Radius, Extend Right) & Fill quick-picker on selected mini-toolbar."
+  "version": "3.1.0",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.1.0-Patch.zip",
+  "sha256": "6e3fcfe85626fd0bb325faf7d46dabd6b9343bcf34d1689f66eedda794b305a0",
+  "signature": "oqgMehUNA4m3UiWYviALSt/WZVbLmXiMlrIxEawuSBNrGEUch87OKLSIz7pb7xilUYLxUNXIbfXePslUt9e2Aw==",
+  "notes": "SetLive v3.1.0 Smart Visibility, Box Text & Templates: exact TradingView per-control text visibility matrix (Boxes/Lines/Annotations/Fib/Patterns ALWAYS visible; Position/InfoLine/Measure show stats on hover/select), full Box Text tab (independent Text Color, Size, Bold/Italic, H-Align, Inside/Outside V-Align, 50% Midline CE, Extend Left/Right), and full Style Templates system (Save/Apply/Set Default + 9 built-in presets incl. Demand OB, Supply OB, FVG, Liquidity Zone, Prop Firm 1% & Scalp Compact)."
 }
