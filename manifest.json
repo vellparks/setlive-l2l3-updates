@@ -1,7 +1,7 @@
 {
-  "version": "2.0.0",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v2.0.0-Patch.zip",
-  "sha256": "2898fbfba3f382af906a39c85592c47496d6cd8cafeb80382ec89f275064d600",
-  "signature": "5fywqm7uF6wQeI/Bkbb2JEu9Y71yB01jxgne5ArbynaIH7pd/WxotJJALiP/e7KcOs1jdF2fYV9Miq8ZcfsGBQ==",
-  "notes": "SetLive v2.0.0 Major Upgrade: TradingView grouped left toolbar flyouts (6 groups, 31 crisp vector tools), interactive drawing select/drag/resize/lock/edit/eraser + Undo/Redo (Ctrl+Z/Ctrl+Y/Del) + floating mini-toolbar, full Chart Settings & Theme Customization (5 presets incl. Midnight Blue & Matrix Black), ultra-clean flat top chrome, and interactive Bar Replay mode (cut candle, play/pause, step, 0.5x-10x speed)."
+  "version": "3.0.0",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.0.0-Patch.zip",
+  "sha256": "f6ac474d4be1417d47a465283646c70f11a05ea9fa280656e8a60653655be8ff",
+  "signature": "xO2DvTW+HOo5zB9YxsB/FbtTvhSGYvFsFPsvfoNcFFjx1RWjD4NecnsJw46ppdPwt4e45n8oEtn1GuBr27WSCw==",
+  "notes": "SetLive v3.0.0 Pro Upgrade: TradingView 2-Pane Indicators/Metrics/Strategies Library (32 real indicators, 5 preset packs, Favorites stars, My Scripts Studio), 44 drawing tools across 9 groups with visible Rectangle/Shapes, Patterns/Harmonics (XABCD, H&S, Elliott), Fixed Range Volume Profile (FRVP), Anchored VWAP, Stay-in-Drawing mode, Favorites Quick-Bar, and full 4-Handle Long/Short Position Tool (Account/Risk%/Qty/TP/SL/R:R + live L2 Wall & POC Order Flow Confluence + Auto HIT TP/SL + CSV Export)."
 }
