@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.2-Patch.zip",
-  "sha256": "c78ad0f62a4d455b2d01e632630658a231fe7cfdfd7407718c83503036c96664",
-  "signature": "VpxqAed1mfO8XfDVHg3dVjl03iARIObl2CraQQOh3mAwoxsF88666c6SwguDBrztIERw1e2k9lMVCrN282fxBg==",
-  "notes": "ATAS-grade upgrade: History Plant backfill, 70% Value Area (POC/VAH/VAL), 3-row Delta/CVD/Volume strip, OHLC live legend, centered 23-row Smart DOM with depth bars & imbalance ratio, atomic MBO L2-mirror sync, and footprint rail bubbles."
+  "version": "1.0.3",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.3-Patch.zip",
+  "sha256": "28834e49c5bbdd08641a1166b167c6cae43f66adc8efea8981d073dc33549a28",
+  "signature": "Y6goYnLPvg4bleaZIFYY73RAAfm84ogkGFA8Z0s26jhTE9D+umJYL09VHoQDp3Vxs2OGRpEEQDTY2NthbZIRCA==",
+  "notes": "41-pair searchable Symbol Catalog (+ Pair), real 24/7 Crypto history backfill (Binance/Bybit/Coinbase), single-session Rithmic History Plant fix with 7-day lookback and holiday notice, and fractional BTC/ETH qty formatting."
 }
