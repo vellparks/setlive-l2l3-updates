@@ -1,7 +1,7 @@
 {
-  "version": "3.6.1",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.6.1-Patch.zip",
-  "sha256": "6517a1b45a5d7ab07741dfc12a54bc90d1a5ad4b4268d91e9660b61d78f14af2",
-  "signature": "Rb6RDirVUZgwqu+u5KUKWQbATfios0c+7ghkatvhxPbiEj5pQmCB3t5rcQGjTEH8+Q78pqNZWSnoaL0ahVVMBQ==",
-  "notes": "SetLive v3.6.1 \u2014 Fixed Windows 10/11 Taskbar & Alt+Tab icon using multi-res setlive.ico + explicit Win32 WM_SETICON (ICON_SMALL/ICON_BIG)."
+  "version": "3.7.0",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.7.0-Patch.zip",
+  "sha256": "a47c177c8c2d5551feb16e0bb350e3f8024f461da33d76dee882abffbeec7ead",
+  "signature": "3mZlaEZREeYKfFp4lFf/ioXbNPWq2SJvUi7JVbGSiLMTuGtUVd4DdrzZU3O39eQhEmSZ4So50YZQkouNZFGTBA==",
+  "notes": "SetLive v3.7.0 \u2014 Added 13 new real indicators (45 total): dedicated SetLive Exclusive suite (Institutional Order Blocks, FVG Imbalance, Liquidity Pools BSL/SSL, Delta Divergence Radar, VWAP \u00b13\u03c3, Adaptive Smart Trend Cloud) + TradingView/International classics (HMA 21, Keltner, Parabolic SAR, Linear Regression Channel, Camarilla Pivots, TTM Squeeze Momentum, MFI 14), 3 new preset packs, and 20 global L2/L3 brokers & feeds with Search & Category filter."
 }
