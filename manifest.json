@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.5-Patch.zip",
-  "sha256": "ffe50a3d1f8f81a816cb710243fab2f83e10c8bef66482f455565208177a66a7",
-  "signature": "n7+j12bTAFmTTqGXU7ZuTgAt0S/g/Q9NDVQn9MidyP/FyNWoEIePa1dEwONnOeJjSW8XH0GL4uVaxmUd7N8VCQ==",
-  "notes": "Full 12-timeframe switcher (15s, 30s, 1m, 3m, 5m, 15m, 30m, 1h, 2h, 4h, 1D, 1W) across Binance, Bybit, Coinbase & Rithmic History, smart HH:MM:SS / Dd countdown timer, compact K/M Cluster Stats, and widened time axis labels."
+  "version": "1.0.6",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.6-Patch.zip",
+  "sha256": "8ce56d6e5fcbc09e57f4e6d98db8d5f058682093cc56ba76f99caa913f85e1cb",
+  "signature": "+D+MzmNKOZLw8fNuOiJ2pJZtDtLKsgLaJNdp0zX0NvcgnghIqeehgRkXcVTnMLPM4vF0yQt1rjKL80/UzKS+BQ==",
+  "notes": "20 built-in Order Flow, Trend & Oscillator indicators (VWAP +/-1sd, EMA 9/21/200, SMA, Bollinger Bands, SuperTrend, Stacked Imbalances, Bar POC, RSI, MACD, CVD, ATR, Stoch) + Custom Indicator Script Studio (safe Pine-like Python DSL with 4 presets, live compile check, BUY/SELL signals & persistence)."
 }
