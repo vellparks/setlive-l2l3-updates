@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.0.0-Patch.zip",
-  "sha256": "f6ac474d4be1417d47a465283646c70f11a05ea9fa280656e8a60653655be8ff",
-  "signature": "xO2DvTW+HOo5zB9YxsB/FbtTvhSGYvFsFPsvfoNcFFjx1RWjD4NecnsJw46ppdPwt4e45n8oEtn1GuBr27WSCw==",
-  "notes": "SetLive v3.0.0 Pro Upgrade: TradingView 2-Pane Indicators/Metrics/Strategies Library (32 real indicators, 5 preset packs, Favorites stars, My Scripts Studio), 44 drawing tools across 9 groups with visible Rectangle/Shapes, Patterns/Harmonics (XABCD, H&S, Elliott), Fixed Range Volume Profile (FRVP), Anchored VWAP, Stay-in-Drawing mode, Favorites Quick-Bar, and full 4-Handle Long/Short Position Tool (Account/Risk%/Qty/TP/SL/R:R + live L2 Wall & POC Order Flow Confluence + Auto HIT TP/SL + CSV Export)."
+  "version": "3.0.1",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.0.1-Patch.zip",
+  "sha256": "c3d63d58396f977a059c771529e5c1328c61305cae18a17c347e3288bc727a56",
+  "signature": "cryy2u8k1k8kRWqrV81AUH7x20HvokPjQF89c+q3AJ9ywJcO+SKdfkLtMWoN1nx8nvePO4fHfIY4s2qtaQQJDw==",
+  "notes": "SetLive v3.0.1 Polish & Live Accuracy: TradingView hover/select-only labels (clean when unfocused!), live P&L diagonal trace line from Entry to Live/Trigger candle with dot & live unrealized P&L (+$ / R), fractional L2 wall size fix (0.42 instead of 0), accurate crypto/forex tick_value math, full Box/Shape Style Dialog (Border Color, Fill Color, Opacity %, Border Width/Style/None, Corner Radius, Extend Right) & Fill quick-picker on selected mini-toolbar."
 }
