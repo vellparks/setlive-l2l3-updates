@@ -1,7 +1,7 @@
 {
-  "version": "3.1.0",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.1.0-Patch.zip",
-  "sha256": "6e3fcfe85626fd0bb325faf7d46dabd6b9343bcf34d1689f66eedda794b305a0",
-  "signature": "oqgMehUNA4m3UiWYviALSt/WZVbLmXiMlrIxEawuSBNrGEUch87OKLSIz7pb7xilUYLxUNXIbfXePslUt9e2Aw==",
-  "notes": "SetLive v3.1.0 Smart Visibility, Box Text & Templates: exact TradingView per-control text visibility matrix (Boxes/Lines/Annotations/Fib/Patterns ALWAYS visible; Position/InfoLine/Measure show stats on hover/select), full Box Text tab (independent Text Color, Size, Bold/Italic, H-Align, Inside/Outside V-Align, 50% Midline CE, Extend Left/Right), and full Style Templates system (Save/Apply/Set Default + 9 built-in presets incl. Demand OB, Supply OB, FVG, Liquidity Zone, Prop Firm 1% & Scalp Compact)."
+  "version": "3.2.0",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.2.0-Patch.zip",
+  "sha256": "630719cab33e105868bbdeb98ce873a83f182d5aa68a60ee41c60fe345db5c27",
+  "signature": "U5KoZXKdE6bd5Dkm9S/9gQQgEI8LO0swO0zB7JeML9+F0Yn4nrkIDsMdiZhtkFhCbzyczeJ39ZZivzVcoGTNAA==",
+  "notes": "SetLive v3.2.0 TradingView Pro Sidebar & Alerts: Unified Right Dock (Order Flow | Object Tree | Data Window | Alerts), real Price Alerts engine with Crossing/Up/Down + sound chime + dashed amber alert lines on chart, OHLC Bars style, Invert Price Scale, and Clone (Ctrl+D) / Copy (Ctrl+C) / Paste (Ctrl+V) drawings."
 }
