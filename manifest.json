@@ -1,7 +1,7 @@
 {
-  "version": "3.4.0",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.4.0-Patch.zip",
-  "sha256": "8136cd7366ae9dc2b3393b028afa933c5aa89d8deb81ad7f40f41dc22bdc9dd9",
-  "signature": "rM7B20IXDd8NfYOwCwai/YGoCbtA9pRvylQtDvjNTktgstDIairB66AGuu3ah0YNQ7z8Nuh+s/kLWaOyxGl1AQ==",
-  "notes": "SetLive v3.4.0 Phase B \u2014 Larger TradingView-scale left toolbar icons (56px / 24px), Bar Replay Paper Trading Simulator (Buy / Sell / Close, Qty spinbox, live dashed Entry line with right-axis pill, real-time uPnL & Equity badge), Jump to Bar/Date picker, and Paper Trade Journal."
+  "version": "3.5.0",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.5.0-Patch.zip",
+  "sha256": "e33ee8e8ea5de15912ede52e95b176a9d5920e766b455ec7be4ad43144a5ccd5",
+  "signature": "XaEkHmdyAZH3pDOAMJLx0ztnyoiQvlQ6CALmPXVmN5GCqLrW2WeOWaVIWyky1cpNjvHs3LHtUd3z5Eqgl66DAQ==",
+  "notes": "SetLive v3.5.0 Phase C \u2014 Named Chart Layouts Save/Load (with Order Flow Pro & Clean Swing presets), % Percentage & Indexed-to-100 Price Scales (axis + bottom nav pills + context menu), Drawing Coordinates Tab (exact P1/P2/P3 & Time editing), and Keyboard Shortcuts Guide (Ctrl+/ or F1)."
 }
