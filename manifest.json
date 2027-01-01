@@ -1,7 +1,7 @@
 {
-  "version": "1.0.9",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.9-Patch.zip",
-  "sha256": "d3eb2477f4b26510137e10c128074bfd17b43cbd7f72d751609da5a67dca4432",
-  "signature": "H5cJ5w2Srye158wdhX+oTYPhky7/AJ6UdKOyPxeh4ufwHrR8DPBDB0CAUvPDpKoJEikSTKjOiJc2DAZV9blmDw==",
-  "notes": "TradingView Pro Vector UI Redesign: crisp monochrome vector line icons (zero emojis), flat hairline top bar with inline clickable TF pills (1m, 5m, 15m, 1h, 4h, D, W), Symbol Search pill, borderless colored OHLC status line, compact LIVE dot pill, crisp Candles/fx/Script/Order Flow menus & polished Light/Dark themes."
+  "version": "2.0.0",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v2.0.0-Patch.zip",
+  "sha256": "2898fbfba3f382af906a39c85592c47496d6cd8cafeb80382ec89f275064d600",
+  "signature": "5fywqm7uF6wQeI/Bkbb2JEu9Y71yB01jxgne5ArbynaIH7pd/WxotJJALiP/e7KcOs1jdF2fYV9Miq8ZcfsGBQ==",
+  "notes": "SetLive v2.0.0 Major Upgrade: TradingView grouped left toolbar flyouts (6 groups, 31 crisp vector tools), interactive drawing select/drag/resize/lock/edit/eraser + Undo/Redo (Ctrl+Z/Ctrl+Y/Del) + floating mini-toolbar, full Chart Settings & Theme Customization (5 presets incl. Midnight Blue & Matrix Black), ultra-clean flat top chrome, and interactive Bar Replay mode (cut candle, play/pause, step, 0.5x-10x speed)."
 }
