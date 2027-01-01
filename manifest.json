@@ -1,7 +1,7 @@
 {
-  "version": "3.3.0",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.3.0-Patch.zip",
-  "sha256": "c392f02ec37d498ee1e0b4618d84f097688c759ad77d14cd55bdddd51c0cc863",
-  "signature": "e70M2kPyMbU5cWNPisqevQtzsYtzjBDQyMc6WDoodQCAlnMcY4abnqJpvq4vb75USyRftx2Yw8jeB2f9irlsAQ==",
-  "notes": "SetLive v3.3.0 Phase A \u2014 Multi-Chart Split Layout (1x1, 2x1, 1x2, 2x2 Quad Grid), Live Watchlist Sidebar (41 symbols w/ Favorites stars & category filter), and pixel-accurate TradingView thin-stroke left toolbar icons with neutral active pills & right-side \u203a flyout chevrons."
+  "version": "3.4.0",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.4.0-Patch.zip",
+  "sha256": "8136cd7366ae9dc2b3393b028afa933c5aa89d8deb81ad7f40f41dc22bdc9dd9",
+  "signature": "rM7B20IXDd8NfYOwCwai/YGoCbtA9pRvylQtDvjNTktgstDIairB66AGuu3ah0YNQ7z8Nuh+s/kLWaOyxGl1AQ==",
+  "notes": "SetLive v3.4.0 Phase B \u2014 Larger TradingView-scale left toolbar icons (56px / 24px), Bar Replay Paper Trading Simulator (Buy / Sell / Close, Qty spinbox, live dashed Entry line with right-axis pill, real-time uPnL & Equity badge), Jump to Bar/Date picker, and Paper Trade Journal."
 }
