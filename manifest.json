@@ -1,7 +1,7 @@
 {
-  "version": "3.6.0",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.6.0-Patch.zip",
-  "sha256": "49942f82f6d64443b8906888bc52df8e0996eda5d5663aa903a6e9cf8e978220",
-  "signature": "xRIzcIW22gGJ7t2FpvFSn3wi/xT+sH5QeGSr7Ww6rWP4wQi2wU0vKF6jC3Hkw/dVfOsadUQj60rlYT0ffRN6Bg==",
-  "notes": "SetLive v3.6.0 \u2014 TradingView-style Indicator Eye Hide/Show toggle pills (dimmed strikethrough + eye_off icon when hidden, 1-click re-enable without deleting, plus \u00d7 remove) and ultra-soft delicate TradingView-style left panel icons (#4a4e5a slate stroke, 1.05px thin rounded lines, neutral active pill)."
+  "version": "3.6.1",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.6.1-Patch.zip",
+  "sha256": "6517a1b45a5d7ab07741dfc12a54bc90d1a5ad4b4268d91e9660b61d78f14af2",
+  "signature": "Rb6RDirVUZgwqu+u5KUKWQbATfios0c+7ghkatvhxPbiEj5pQmCB3t5rcQGjTEH8+Q78pqNZWSnoaL0ahVVMBQ==",
+  "notes": "SetLive v3.6.1 \u2014 Fixed Windows 10/11 Taskbar & Alt+Tab icon using multi-res setlive.ico + explicit Win32 WM_SETICON (ICON_SMALL/ICON_BIG)."
 }
