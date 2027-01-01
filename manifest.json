@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.4-Patch.zip",
-  "sha256": "a6ca8c6d73b258c0f8e9691ef937687aa75614b54bf4a0853e8861164d8fa26c",
-  "signature": "6D8HKCvwmD1Cy6pAcflis1/SPfPUd+unLH2tFMXGG2J4TWfixw3EDtZ1aIufAWB/9yF4ghvOq6DXQhSG31J4Cw==",
-  "notes": "Exact real Binance tick sizes (DOGE 0.00001, XRP/ADA/SUI 0.0001, SOL 0.01, etc.), unrounded live OHLC candles, real-time @trade tick stream, bar close countdown timer, live tick heartbeat, and K/M big-trade bubble formatting."
+  "version": "1.0.5",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.5-Patch.zip",
+  "sha256": "ffe50a3d1f8f81a816cb710243fab2f83e10c8bef66482f455565208177a66a7",
+  "signature": "n7+j12bTAFmTTqGXU7ZuTgAt0S/g/Q9NDVQn9MidyP/FyNWoEIePa1dEwONnOeJjSW8XH0GL4uVaxmUd7N8VCQ==",
+  "notes": "Full 12-timeframe switcher (15s, 30s, 1m, 3m, 5m, 15m, 30m, 1h, 2h, 4h, 1D, 1W) across Binance, Bybit, Coinbase & Rithmic History, smart HH:MM:SS / Dd countdown timer, compact K/M Cluster Stats, and widened time axis labels."
 }
