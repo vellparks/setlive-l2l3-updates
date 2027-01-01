@@ -1,7 +1,7 @@
 {
-  "version": "3.2.0",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.2.0-Patch.zip",
-  "sha256": "630719cab33e105868bbdeb98ce873a83f182d5aa68a60ee41c60fe345db5c27",
-  "signature": "U5KoZXKdE6bd5Dkm9S/9gQQgEI8LO0swO0zB7JeML9+F0Yn4nrkIDsMdiZhtkFhCbzyczeJ39ZZivzVcoGTNAA==",
-  "notes": "SetLive v3.2.0 TradingView Pro Sidebar & Alerts: Unified Right Dock (Order Flow | Object Tree | Data Window | Alerts), real Price Alerts engine with Crossing/Up/Down + sound chime + dashed amber alert lines on chart, OHLC Bars style, Invert Price Scale, and Clone (Ctrl+D) / Copy (Ctrl+C) / Paste (Ctrl+V) drawings."
+  "version": "3.2.1",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.2.1-Patch.zip",
+  "sha256": "4c1da136165bd4c2f47b36e5a7d8dc4f8b66ff4e2198ade33ba398673cc059e3",
+  "signature": "0UEnt78Q9Vvoy+HsCNqpj2SGPZjt/i5Rcfnb3jbNERfwbROyWOjZaGwGq/Y5DrpFh/wU5L6/pGJ3XVI7cKlzAg==",
+  "notes": "SetLive v3.2.1 Hotfix & TradingView Typography: fixed Metrics crash (grouped tuple unpack) and Strategies crash (BacktestResult.trades), unified crisp antialiased Segoe UI typography across the app, and added monochrome vector icons to Metrics, Strategies, Order Flow, Objects, Data Window, and Alerts tabs."
 }
