@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.5.0-Patch.zip",
-  "sha256": "e33ee8e8ea5de15912ede52e95b176a9d5920e766b455ec7be4ad43144a5ccd5",
-  "signature": "XaEkHmdyAZH3pDOAMJLx0ztnyoiQvlQ6CALmPXVmN5GCqLrW2WeOWaVIWyky1cpNjvHs3LHtUd3z5Eqgl66DAQ==",
-  "notes": "SetLive v3.5.0 Phase C \u2014 Named Chart Layouts Save/Load (with Order Flow Pro & Clean Swing presets), % Percentage & Indexed-to-100 Price Scales (axis + bottom nav pills + context menu), Drawing Coordinates Tab (exact P1/P2/P3 & Time editing), and Keyboard Shortcuts Guide (Ctrl+/ or F1)."
+  "version": "3.6.0",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.6.0-Patch.zip",
+  "sha256": "49942f82f6d64443b8906888bc52df8e0996eda5d5663aa903a6e9cf8e978220",
+  "signature": "xRIzcIW22gGJ7t2FpvFSn3wi/xT+sH5QeGSr7Ww6rWP4wQi2wU0vKF6jC3Hkw/dVfOsadUQj60rlYT0ffRN6Bg==",
+  "notes": "SetLive v3.6.0 \u2014 TradingView-style Indicator Eye Hide/Show toggle pills (dimmed strikethrough + eye_off icon when hidden, 1-click re-enable without deleting, plus \u00d7 remove) and ultra-soft delicate TradingView-style left panel icons (#4a4e5a slate stroke, 1.05px thin rounded lines, neutral active pill)."
 }
