@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.3-Patch.zip",
-  "sha256": "28834e49c5bbdd08641a1166b167c6cae43f66adc8efea8981d073dc33549a28",
-  "signature": "Y6goYnLPvg4bleaZIFYY73RAAfm84ogkGFA8Z0s26jhTE9D+umJYL09VHoQDp3Vxs2OGRpEEQDTY2NthbZIRCA==",
-  "notes": "41-pair searchable Symbol Catalog (+ Pair), real 24/7 Crypto history backfill (Binance/Bybit/Coinbase), single-session Rithmic History Plant fix with 7-day lookback and holiday notice, and fractional BTC/ETH qty formatting."
+  "version": "1.0.4",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v1.0.4-Patch.zip",
+  "sha256": "a6ca8c6d73b258c0f8e9691ef937687aa75614b54bf4a0853e8861164d8fa26c",
+  "signature": "6D8HKCvwmD1Cy6pAcflis1/SPfPUd+unLH2tFMXGG2J4TWfixw3EDtZ1aIufAWB/9yF4ghvOq6DXQhSG31J4Cw==",
+  "notes": "Exact real Binance tick sizes (DOGE 0.00001, XRP/ADA/SUI 0.0001, SOL 0.01, etc.), unrounded live OHLC candles, real-time @trade tick stream, bar close countdown timer, live tick heartbeat, and K/M big-trade bubble formatting."
 }
