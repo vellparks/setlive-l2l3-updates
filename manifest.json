@@ -1,7 +1,7 @@
 {
-  "version": "3.2.1",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.2.1-Patch.zip",
-  "sha256": "4c1da136165bd4c2f47b36e5a7d8dc4f8b66ff4e2198ade33ba398673cc059e3",
-  "signature": "0UEnt78Q9Vvoy+HsCNqpj2SGPZjt/i5Rcfnb3jbNERfwbROyWOjZaGwGq/Y5DrpFh/wU5L6/pGJ3XVI7cKlzAg==",
-  "notes": "SetLive v3.2.1 Hotfix & TradingView Typography: fixed Metrics crash (grouped tuple unpack) and Strategies crash (BacktestResult.trades), unified crisp antialiased Segoe UI typography across the app, and added monochrome vector icons to Metrics, Strategies, Order Flow, Objects, Data Window, and Alerts tabs."
+  "version": "3.3.0",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.3.0-Patch.zip",
+  "sha256": "c392f02ec37d498ee1e0b4618d84f097688c759ad77d14cd55bdddd51c0cc863",
+  "signature": "e70M2kPyMbU5cWNPisqevQtzsYtzjBDQyMc6WDoodQCAlnMcY4abnqJpvq4vb75USyRftx2Yw8jeB2f9irlsAQ==",
+  "notes": "SetLive v3.3.0 Phase A \u2014 Multi-Chart Split Layout (1x1, 2x1, 1x2, 2x2 Quad Grid), Live Watchlist Sidebar (41 symbols w/ Favorites stars & category filter), and pixel-accurate TradingView thin-stroke left toolbar icons with neutral active pills & right-side \u203a flyout chevrons."
 }
