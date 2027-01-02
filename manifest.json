@@ -1,7 +1,7 @@
 {
-  "version": "3.8.0",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.8.0-Patch.zip",
-  "sha256": "2b1bc59412e82db8322c716fe7cf6ede6838688b64a17d2779400f594ae152b1",
-  "signature": "xhBn3BFjznyd/77BKd7SJyQb+ldQvWUzRgIsXNhZ17J9u0jrXXAki2g8IJ9TqxjUSdKRbOwgBgiA+ShtyZhkAw==",
-  "notes": "SetLive v3.8.0 \u2014 Live Running Pair Pill sync (top-left search pill always reflects the exact live stream such as BTCUSDT or resolved Rithmic contract MGCG7), plus Live Provider Pair Directory fetching ALL active pairs directly from Binance (851+ pairs), Bybit, Coinbase, OKX, Kraken, Hyperliquid & custom ticker entry for any broker."
+  "version": "3.9.0",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.9.0-Patch.zip",
+  "sha256": "bc9ee3daf3062edfe82da5d3866354759ba8fe91fb96a0169bc6368a8f113828",
+  "signature": "2R5NW/Ow1hW+BvVPe+7BmzBdG30hR8GTf3M7D3902UZsv7a5eHfoFzH7DTQPSD5lW2hikjYBnAUsrw3Hp1kkDA==",
+  "notes": "SetLive v3.9.0 \u2014 Double-click any indicator pill to edit Inputs (Length/Mult) & Style (Color/Width) in TradingView-style IndicatorSettingsDialog, right-click indicator menu + Clear All Indicators, Shift-key straight 0\u00b0/45\u00b0/90\u00b0 angle lock for lines & square/circle lock for shapes, plus full TradingView Alt+H/V/T/F/A/R/L/P/I/G & Arrow-pan shortcuts."
 }
