@@ -1,7 +1,7 @@
 {
-  "version": "4.0.0",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v4.0.0-Patch.zip",
-  "sha256": "1e98b62f6208da4b3595cd0510114beac9e913062e0d081094a9365ed8fd58ca",
-  "signature": "tRi2ChebNRtv8DD7GUi+LW5mFRFbEjZrqplbor0CKLU8OUfVio3fK8ltJdzGh330qwFXFZq/kbEgA40b8vLbBw==",
-  "notes": "SetLive v4.0.0 \u2014 Official R | Trader Pro Plug-In Mode (127.0.0.1:3010 / 3012, RAPI_MD_ENCODING=4, RAPI_IH_ENCODING=4) inside SetLiveRithmicBridge.exe so ALL 14-day trial, Rithmic Paper Trading & Prop Firm accounts can connect alongside R | Trader Pro with 'Allow Plug-ins' enabled \u2014 plus full multi-attempt error reporting."
+  "version": "4.1.0",
+  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.1.0/SetLive-v4.1.0-Patch.zip",
+  "sha256": "8c7dba19d66cf74c83188d828295154a1b5e38436326ea1480331cee77cd81e5",
+  "signature": "jx4GhOx1ryh+BXgYr8WXri6f6bEep3drEVyBJzeeAIgZjpJE0iSdcQ1FiWCma17KeuVEZkjUAmpSmfGYPZbNAA==",
+  "notes": "SetLive v4.1.0 \u2014 105 TOTAL Real Clean-Room Built-in Indicators! Added 60 new indicators (28 overlays + 32 oscillators) with full Eye Hide/Show, \u00d7 Remove & Double-Click Inputs/Style Settings."
 }
