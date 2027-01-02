@@ -1,7 +1,7 @@
 {
-  "version": "4.2.1",
-  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.2.1/SetLive-v4.2.1-Patch.zip",
-  "sha256": "aa26b8f7f7746165dbc1e0e101be64d1e3d0ee44e4b4a037718fa4c7f4396709",
-  "signature": "IqaLGXwCp5vtxrgFvT6lfNu4vbcKFe0i3Bjt1HxU3oonYAHW5FSlpFxccTz2aG062fWHtTKYsUtFdBMJGaW3CQ==",
-  "notes": "SetLive v4.2.1 \u2014 Separate visible Zoom In (+) and Zoom Out (\u2212) buttons on the left toolbar with right-click quick menu (Zoom In, Zoom Out, Fit / Reset View)."
+  "version": "4.2.2",
+  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.2.2/SetLive-v4.2.2-Patch.zip",
+  "sha256": "ab7ee1f4be0856ba9c86eadd8f8e7583f6799038b90fe2f9373d6c34dd015be6",
+  "signature": "/TyUS97ovuTYk51aNjjOsJd0QAtbpFZDOOh/eJfBlAIU4c0nNt5FHsMdKNEoqbUtSZSLZCKGNib85fQN6YyOBw==",
+  "notes": "SetLive v4.2.2 \u2014 TradingView-accurate Long/Short Position tracking line! Live P&L diagonal dashed line now stays hidden until price actually touches/fills Entry (shows PENDING), starts from the exact fill candle, and checks TP/SL hits only after fill."
 }
