@@ -1,7 +1,7 @@
 {
-  "version": "3.9.0",
-  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v3.9.0-Patch.zip",
-  "sha256": "bc9ee3daf3062edfe82da5d3866354759ba8fe91fb96a0169bc6368a8f113828",
-  "signature": "2R5NW/Ow1hW+BvVPe+7BmzBdG30hR8GTf3M7D3902UZsv7a5eHfoFzH7DTQPSD5lW2hikjYBnAUsrw3Hp1kkDA==",
-  "notes": "SetLive v3.9.0 \u2014 Double-click any indicator pill to edit Inputs (Length/Mult) & Style (Color/Width) in TradingView-style IndicatorSettingsDialog, right-click indicator menu + Clear All Indicators, Shift-key straight 0\u00b0/45\u00b0/90\u00b0 angle lock for lines & square/circle lock for shapes, plus full TradingView Alt+H/V/T/F/A/R/L/P/I/G & Arrow-pan shortcuts."
+  "version": "4.0.0",
+  "download_url": "https://raw.githubusercontent.com/vellparks/setlive-l2l3-updates/main/releases/SetLive-v4.0.0-Patch.zip",
+  "sha256": "1e98b62f6208da4b3595cd0510114beac9e913062e0d081094a9365ed8fd58ca",
+  "signature": "tRi2ChebNRtv8DD7GUi+LW5mFRFbEjZrqplbor0CKLU8OUfVio3fK8ltJdzGh330qwFXFZq/kbEgA40b8vLbBw==",
+  "notes": "SetLive v4.0.0 \u2014 Official R | Trader Pro Plug-In Mode (127.0.0.1:3010 / 3012, RAPI_MD_ENCODING=4, RAPI_IH_ENCODING=4) inside SetLiveRithmicBridge.exe so ALL 14-day trial, Rithmic Paper Trading & Prop Firm accounts can connect alongside R | Trader Pro with 'Allow Plug-ins' enabled \u2014 plus full multi-attempt error reporting."
 }
