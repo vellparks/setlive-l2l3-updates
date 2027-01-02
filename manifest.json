@@ -1,7 +1,7 @@
 {
-  "version": "4.4.0",
-  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.4.0/SetLive-v4.4.0-Patch.zip",
-  "sha256": "63e0240fd38b8977448374e39f0e80f8ba0b1460d261e4d7cca970a4bd107a92",
-  "signature": "YvPiOlaRL9yPv9K3HYXfHqaUhJxVQtSr7hHyj8URTE7nBN4yJX3NT8KAcLxbZ0kVWbdShgjjNlpX5S3JMwCSCw==",
-  "notes": "SetLive v4.4.0 \u2014 TradingView Bottom Range Bar & Go to Date/Range! Added 1D | 5D | 1M | 3M | 6M | YTD | 1Y | 5Y | All range presets, Calendar 'Go to' dialog (Alt+G) with Date & Custom range tabs, vertical highlight beam, live UTC timezone clock, and % | log | auto scale toggles."
+  "version": "4.5.0",
+  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.5.0/SetLive-v4.5.0-Patch.zip",
+  "sha256": "dfc693f444977186cdc58f4c923768817ca8d1ee7d8fd7ff420e7c1a48171f45",
+  "signature": "ybLYnMubz8pw+3plzfo9N07G2HHLTodQCqKgQozhl/bywfWIKrBYmNmsWpGAxcIosawfutl9cfpBsbFMPq/mBg==",
+  "notes": "SetLive v4.5.0 \u2014 7-Feature TradingView Power Upgrade! Per-tool clickable Star \u2605/\u2606 Favorites inside every tool menu, instant cached TF switching without WebSocket reconnect, full Sessions + ICT Killzones (Asian/LDN Open/NY AM/Silver Bullet/LDN Close/NY PM/NY Midnight Open), unlimited Shift-key straight trendlines, right-side screen/toolbar clamping, Hide/Show Favorite Drawing Tools Toolbar, and drag-and-drop reordering inside Favorites!"
 }
