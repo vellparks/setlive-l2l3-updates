@@ -1,7 +1,7 @@
 {
-  "version": "4.1.0",
-  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.1.0/SetLive-v4.1.0-Patch.zip",
-  "sha256": "8c7dba19d66cf74c83188d828295154a1b5e38436326ea1480331cee77cd81e5",
-  "signature": "jx4GhOx1ryh+BXgYr8WXri6f6bEep3drEVyBJzeeAIgZjpJE0iSdcQ1FiWCma17KeuVEZkjUAmpSmfGYPZbNAA==",
-  "notes": "SetLive v4.1.0 \u2014 105 TOTAL Real Clean-Room Built-in Indicators! Added 60 new indicators (28 overlays + 32 oscillators) with full Eye Hide/Show, \u00d7 Remove & Double-Click Inputs/Style Settings."
+  "version": "4.2.0",
+  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.2.0/SetLive-v4.2.0-Patch.zip",
+  "sha256": "43b25f0a6b0d7b48a23471354f56adeceda12eb84abc0126498c76b8c5021202",
+  "signature": "C+pNSf+Xzt0qNRMOgpCFxyG9NKaG2KjDDHnzlzZlFl0MCIYuT+Q6Woqu1fOgaDQfJUQuLwXyEenps6KOGL9DCA==",
+  "notes": "SetLive v4.2.0 \u2014 Universal Absorption Bubbles across ALL Data Providers! Added historical bar-based absorption detection, adaptive fractional volume threshold (works for crypto 0.05-1.0 BTC as well as futures), L2 \u00b11 tick + stall fallback, and independent Absorption Ring rendering."
 }
