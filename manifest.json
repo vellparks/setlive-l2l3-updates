@@ -1,7 +1,7 @@
 {
-  "version": "4.2.3",
-  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.2.3/SetLive-v4.2.3-Patch.zip",
-  "sha256": "0caf61d2c2ba680bb429526cdc7216b0082aca2b42a5d273ebaf9127755ea694",
-  "signature": "WaMd26dQj/YSBVLpmDd9z5zepUWMxn55+7m+y4Yu98qSznB4Wn9E6zasnN9CvKjdgBLKoaiXRCIr3Iw7sbhxCA==",
-  "notes": "SetLive v4.2.3 \u2014 Fixed SSL CERTIFICATE_VERIFY_FAILED on fresh Windows PCs! Added verified certifi + Windows OS Root/CA store SSL context across ALL WebSocket (Binance, Bybit, Coinbase, OKX, Kraken, Hyperliquid, Custom WSS) and HTTPS connections."
+  "version": "4.3.0",
+  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.3.0/SetLive-v4.3.0-Patch.zip",
+  "sha256": "02b8ebcab8fe60a2d8ba221e4da5d83f24ff087f095f8c7e953526f5b1cc66b2",
+  "signature": "qCw34lOU5c/zeR6yBr2/LpYds4zWs021SaoNZpxIJ6ZXftBIr8/K//mwYvrKRGq2K+RjAhp0c2uSefRDg9zyBw==",
+  "notes": "SetLive v4.3.0 \u2014 11-Feature TradingView Pro Upgrade! Fixed all 9 chart styles (Hollow/OHLC/Line/Area/Heikin Ashi/Footprint), added Trading Sessions/ICT Killzones/Day Breaks, UTC/IST/NY/London/Tokyo timezone clock, type-digit 'Change interval' popup, draggable floating Favorites bar, glowing Absorption Rings, Object Tree custom folders with hide/show, named Watchlists (+ List / + Add Pair), Magnet blue OHLC snap ring, +260 bar future drawing range & 60 FPS lag-free drawing!"
 }
