@@ -1,7 +1,7 @@
 {
-  "version": "4.2.2",
-  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.2.2/SetLive-v4.2.2-Patch.zip",
-  "sha256": "ab7ee1f4be0856ba9c86eadd8f8e7583f6799038b90fe2f9373d6c34dd015be6",
-  "signature": "/TyUS97ovuTYk51aNjjOsJd0QAtbpFZDOOh/eJfBlAIU4c0nNt5FHsMdKNEoqbUtSZSLZCKGNib85fQN6YyOBw==",
-  "notes": "SetLive v4.2.2 \u2014 TradingView-accurate Long/Short Position tracking line! Live P&L diagonal dashed line now stays hidden until price actually touches/fills Entry (shows PENDING), starts from the exact fill candle, and checks TP/SL hits only after fill."
+  "version": "4.2.3",
+  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.2.3/SetLive-v4.2.3-Patch.zip",
+  "sha256": "0caf61d2c2ba680bb429526cdc7216b0082aca2b42a5d273ebaf9127755ea694",
+  "signature": "WaMd26dQj/YSBVLpmDd9z5zepUWMxn55+7m+y4Yu98qSznB4Wn9E6zasnN9CvKjdgBLKoaiXRCIr3Iw7sbhxCA==",
+  "notes": "SetLive v4.2.3 \u2014 Fixed SSL CERTIFICATE_VERIFY_FAILED on fresh Windows PCs! Added verified certifi + Windows OS Root/CA store SSL context across ALL WebSocket (Binance, Bybit, Coinbase, OKX, Kraken, Hyperliquid, Custom WSS) and HTTPS connections."
 }
