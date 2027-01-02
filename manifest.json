@@ -1,7 +1,7 @@
 {
-  "version": "4.3.0",
-  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.3.0/SetLive-v4.3.0-Patch.zip",
-  "sha256": "02b8ebcab8fe60a2d8ba221e4da5d83f24ff087f095f8c7e953526f5b1cc66b2",
-  "signature": "qCw34lOU5c/zeR6yBr2/LpYds4zWs021SaoNZpxIJ6ZXftBIr8/K//mwYvrKRGq2K+RjAhp0c2uSefRDg9zyBw==",
-  "notes": "SetLive v4.3.0 \u2014 11-Feature TradingView Pro Upgrade! Fixed all 9 chart styles (Hollow/OHLC/Line/Area/Heikin Ashi/Footprint), added Trading Sessions/ICT Killzones/Day Breaks, UTC/IST/NY/London/Tokyo timezone clock, type-digit 'Change interval' popup, draggable floating Favorites bar, glowing Absorption Rings, Object Tree custom folders with hide/show, named Watchlists (+ List / + Add Pair), Magnet blue OHLC snap ring, +260 bar future drawing range & 60 FPS lag-free drawing!"
+  "version": "4.4.0",
+  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.4.0/SetLive-v4.4.0-Patch.zip",
+  "sha256": "63e0240fd38b8977448374e39f0e80f8ba0b1460d261e4d7cca970a4bd107a92",
+  "signature": "YvPiOlaRL9yPv9K3HYXfHqaUhJxVQtSr7hHyj8URTE7nBN4yJX3NT8KAcLxbZ0kVWbdShgjjNlpX5S3JMwCSCw==",
+  "notes": "SetLive v4.4.0 \u2014 TradingView Bottom Range Bar & Go to Date/Range! Added 1D | 5D | 1M | 3M | 6M | YTD | 1Y | 5Y | All range presets, Calendar 'Go to' dialog (Alt+G) with Date & Custom range tabs, vertical highlight beam, live UTC timezone clock, and % | log | auto scale toggles."
 }
