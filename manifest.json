@@ -1,7 +1,7 @@
 {
-  "version": "4.2.0",
-  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.2.0/SetLive-v4.2.0-Patch.zip",
-  "sha256": "43b25f0a6b0d7b48a23471354f56adeceda12eb84abc0126498c76b8c5021202",
-  "signature": "C+pNSf+Xzt0qNRMOgpCFxyG9NKaG2KjDDHnzlzZlFl0MCIYuT+Q6Woqu1fOgaDQfJUQuLwXyEenps6KOGL9DCA==",
-  "notes": "SetLive v4.2.0 \u2014 Universal Absorption Bubbles across ALL Data Providers! Added historical bar-based absorption detection, adaptive fractional volume threshold (works for crypto 0.05-1.0 BTC as well as futures), L2 \u00b11 tick + stall fallback, and independent Absorption Ring rendering."
+  "version": "4.2.1",
+  "download_url": "https://github.com/vellparks/setlive-l2l3-updates/releases/download/v4.2.1/SetLive-v4.2.1-Patch.zip",
+  "sha256": "aa26b8f7f7746165dbc1e0e101be64d1e3d0ee44e4b4a037718fa4c7f4396709",
+  "signature": "IqaLGXwCp5vtxrgFvT6lfNu4vbcKFe0i3Bjt1HxU3oonYAHW5FSlpFxccTz2aG062fWHtTKYsUtFdBMJGaW3CQ==",
+  "notes": "SetLive v4.2.1 \u2014 Separate visible Zoom In (+) and Zoom Out (\u2212) buttons on the left toolbar with right-click quick menu (Zoom In, Zoom Out, Fit / Reset View)."
 }
